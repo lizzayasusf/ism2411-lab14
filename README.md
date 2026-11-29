@@ -2,4 +2,12 @@
 
 Liz M Zayas Marrero  
 
-python clean.py
+This program cleans a messy sales dataset by:
+- Handling missing values
+- Standardizing column names
+- Fixing data types
+- Removing duplicates
+- Removing outliers
+- Creating a revenue column
+
+Run: python clean.py
